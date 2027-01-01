@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DYA · Auction House</title>
+
+<!-- Bootstrap RTL/LTR -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Toastr -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastr@2.1.4/build/toastr.min.css">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container-fluid px-4 px-lg-5">
+    <nav class="d-flex align-items-center justify-content-between py-3">
+
+      <!-- Left: Logo + Designed by -->
+      <div class="d-flex align-items-center gap-5">
+        <a href="index.html" class="brand-logo">D Y A</a>
+        <span class="designed-by d-none d-md-inline">DESIGNED BY - DONYA ALKHORASSANI</span>
+      </div>
+
+      <!-- Right: Nav + VIP Login -->
+      <div class="d-flex align-items-center gap-4">
+        <ul class="nav-links d-none d-lg-flex align-items-center gap-4 mb-0">
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="auctions.html">Auctions</a></li>
+          <li><a href="contact.html">contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <a href="login.html" class="btn-vip">VIP Login</a>
+
+        <!-- Mobile toggle -->
+        <button class="btn mobile-toggle d-lg-none" id="mobileToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu d-lg-none" id="mobileMenu">
+      <a href="gallery.html">Gallery</a>
+      <a href="auctions.html">Auctions</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">contact</a>
+      <a href="login.html">VIP Login</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span>THE NOIR COLLECTION &nbsp;/&nbsp; VOL. 01</span>
+      </div>
+
+      <h1 class="hero-title">
+        Acquire the<br>
+        <em>Extraordinary</em>
+      </h1>
+
+      <p class="hero-desc">
+        Rare timepieces, fine art, and remarkable<br>
+        objects selected for the discerning collector.
+      </p>
+
+      <a href="gallery.html" class="btn-explore">
+        Explore the lots <i class="fas fa-arrow-right ms-2"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <!-- ⬇️⬇️ ضع اسم صورة الساعة هنا ⬇️⬇️ -->
+    <img src="images/Hero.png" alt="Gold Timepiece" class="hero-img">
+    <!-- ⬆️⬆️ ضع اسم صورة الساعة هنا ⬆️⬆️ -->
+
+    <div class="hero-caption">01 &nbsp;/&nbsp; THE ART OF TIME</div>
+  </div>
+</section>
+
+<!-- ================= WOWSLIDER SECTION ================= -->
+<section class="wowslider-section container-fluid px-4 px-lg-5 py-5">
+  <div class="lots-header d-flex flex-wrap align-items-end justify-content-between gap-2 mb-4">
+    <div>
+      <div class="lots-eyebrow">02 &nbsp;/&nbsp; COLLECTION REEL</div>
+      <h2 class="lots-title">Featured Highlights</h2>
+    </div>
+    <div class="lots-subtitle">WOWSLIDER GALLERY</div>
+  </div>
+
+  <!-- WowSlider Container -->
+  <div id="wowslider-container1" class="dya-wowslider">
+    <div class="ws_images">
+      <ul>
+        <li><img src="images/Lot 001 image.png" alt="Vintage Patek Philippe" title="Vintage Patek Philippe"></li>
+        <li><img src="images/Lot 002 image.png" alt="The Storm at Sea" title="The Storm at Sea"></li>
+        <li><img src="images/Lot 004 image.png" alt="Cartier Tank Louis" title="Cartier Tank Louis"></li>
+        <li><img src="images/Lot 006 image.png" alt="Vacheron Constantin" title="Vacheron Constantin"></li>
+      </ul>
+    </div>
+    <div class="ws_bullets">
+      <div>
+        <a href="#" data-slide="0"><span>1</span></a>
+        <a href="#" data-slide="1"><span>2</span></a>
+        <a href="#" data-slide="2"><span>3</span></a>
+        <a href="#" data-slide="3"><span>4</span></a>
+      </div>
+    </div>
+    <div class="ws_controls">
+      <a href="#" class="ws_prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></a>
+      <a href="#" class="ws_next" aria-label="Next"><i class="fas fa-chevron-right"></i></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="d-flex flex-wrap align-items-center justify-content-between py-4 gap-3">
+
+      <div class="d-flex align-items-center gap-4">
+        <a href="index.html" class="brand-logo footer-logo">D Y A</a>
+        <span class="copyright">
+            © 2026 D Y A Auction House ·
+            <a href="#" data-ajax-url="ajax/modal1.html" data-ajax-title="Auction Rules" style="color:#D6B24C;text-decoration:underline;">Auction Rules</a> ·
+            <a href="#" data-ajax-url="ajax/modal2.html" data-ajax-title="Consign With DYA" style="color:#D6B24C;text-decoration:underline;">Consign</a>
+        </span>
+      </div>
+
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/toastr@2.1.4/build/toastr.min.css"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+

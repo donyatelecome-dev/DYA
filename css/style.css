@@ -1,0 +1,1183 @@
+
+/* ================= ROOT ================= */
+:root {
+  --bg-black: #050505;
+  --bg-dark: #0a0a0a;
+  --gold: #D6B24C;
+  --gold-light: #E3C56E;
+  --white: #FFFFFF;
+  --gray: #A0A0A0;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--bg-black);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ================= HEADER ================= */
+.site-header {
+  background: var(--bg-black);
+  border-bottom: 1px solid rgba(214, 178, 76, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: var(--gold);
+}
+
+.designed-by {
+  font-size: 0.65rem;
+  letter-spacing: 1.8px;
+  color: var(--gold);
+  opacity: 0.85;
+  font-weight: 400;
+}
+
+.nav-links a {
+  font-size: 0.82rem;
+  color: var(--white);
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  transition: color 0.25s ease;
+}
+.nav-links a:hover { color: var(--gold); }
+
+.btn-vip {
+  font-size: 0.78rem;
+  color: var(--white);
+  border: 1px solid rgba(214, 178, 76, 0.55);
+  padding: 9px 22px;
+  border-radius: 30px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+.btn-vip:hover {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+}
+
+.mobile-toggle {
+  color: var(--gold);
+  border: 1px solid rgba(214,178,76,0.4);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 8px 20px;
+  border-top: 1px solid var(--border);
+}
+.mobile-menu.show { display: flex; }
+.mobile-menu a {
+  font-size: 0.9rem;
+  color: #fff;
+}
+.mobile-menu a:hover { color: var(--gold); }
+
+/* ================= HERO ================= */
+.hero {
+  display: flex;
+  min-height: calc(100vh - 160px);
+  background: var(--bg-black);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left {
+  flex: 0 0 46%;
+  display: flex;
+  align-items: center;
+  padding: 60px 40px 60px 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.hero-tag {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.68rem;
+  letter-spacing: 2.2px;
+  color: var(--gold);
+  margin-bottom: 26px;
+  font-weight: 500;
+}
+
+.tag-line {
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+  display: inline-block;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 5.5vw, 5.2rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 26px;
+  letter-spacing: -0.5px;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.hero-desc {
+  color: var(--gray);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 34px;
+  font-weight: 300;
+}
+
+.btn-explore {
+  display: inline-flex;
+  align-items: center;
+  background: var(--gold);
+  color: #000;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 14px 26px;
+  border-radius: 8px;
+  letter-spacing: 0.2px;
+  transition: all 0.3s ease;
+}
+.btn-explore:hover {
+  background: var(--gold-light);
+  color: #000;
+  transform: translateY(-2px);
+}
+.btn-explore i { font-size: 0.75rem; }
+
+.hero-right {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* caption bottom right */
+.hero-caption {
+  position: absolute;
+  bottom: 28px;
+  right: 36px;
+  font-size: 0.68rem;
+  letter-spacing: 2.2px;
+  color: #ffffff;
+  font-weight: 400;
+  background: rgba(0,0,0,0.35);
+  padding: 6px 12px;
+  backdrop-filter: blur(4px);
+  border-radius: 4px;
+}
+
+/* ================= FOOTER ================= */
+.site-footer {
+  background: var(--bg-black);
+  border-top: 1px solid rgba(214, 178, 76, 0.25);
+}
+
+.footer-logo { font-size: 1.3rem; }
+
+.copyright {
+  font-size: 0.75rem;
+  color: var(--gray);
+  letter-spacing: 0.3px;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+}
+
+.socials a {
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(214, 178, 76, 0.35);
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+.socials a:hover {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    min-height: auto;
+  }
+  .hero-left {
+    flex: 1 1 auto;
+    padding: 50px 28px 30px;
+    text-align: left;
+  }
+  .hero-right {
+    height: 420px;
+  }
+  .hero-title {
+    font-size: clamp(2.6rem, 8vw, 3.8rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-left { padding: 36px 20px 24px; }
+  .hero-right { height: 320px; }
+  .designed-by { display: none; }
+  .hero-desc br { display: none; }
+  .hero-caption { right: 16px; bottom: 16px; font-size: 0.6rem; }
+  .copyright { font-size: 0.7rem; }
+}
+
+/* auctions css*/
+/* ================= ACTIVE LINK ================= */
+.nav-links a.active-link {
+  color: var(--gold);
+}
+
+/* ================= FEATURED LOTS SECTION ================= */
+.lots-section {
+  background: var(--bg-black);
+  padding: 30px 0 60px;
+}
+
+.lots-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 20px;
+  margin-bottom: 34px;
+}
+
+.lots-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 2.2px;
+  color: var(--gold);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.lots-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  color: var(--white);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.lots-subtitle {
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  color: #b8b8b8;
+  text-transform: uppercase;
+  padding-bottom: 6px;
+}
+
+/* ================= LOT CARD ================= */
+.lot-card {
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.lot-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(214, 178, 76, 0.4);
+}
+
+.lot-img-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+.lot-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.lot-card:hover .lot-img {
+  transform: scale(1.05);
+}
+
+.lot-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lot-meta {
+  font-size: 0.65rem;
+  letter-spacing: 1.8px;
+  color: #9a9a9a;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.lot-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: #f2f2f2;
+  margin-bottom: 32px;
+  line-height: 1.25;
+}
+
+.lot-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.lot-bid-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.bid-label {
+  font-size: 0.6rem;
+  letter-spacing: 1.5px;
+  color: #8c8c8c;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.bid-price {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.3px;
+}
+
+.btn-bid {
+  background: var(--gold);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-bid:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 991px) {
+  .lots-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  .lots-subtitle {
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .lots-section {
+    padding: 20px 0 40px;
+  }
+  .lot-name {
+    font-size: 1.25rem;
+    margin-bottom: 22px;
+  }
+  .lot-body {
+    padding: 18px;
+  }
+  .btn-bid {
+    padding: 9px 16px;
+    font-size: 0.78rem;
+  }
+}
+
+/* gallery css */
+/* ================= LOT MODAL ================= */
+.lot-modal .modal-backdrop,
+.modal-backdrop.show {
+  opacity: 0.78;
+}
+
+.modal-lot-dialog {
+  max-width: 880px;
+}
+
+.lot-modal-content {
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+}
+
+/* زر الإغلاق الدائري فوق يمين */
+.lot-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(20, 20, 20, 0.6);
+  color: #fff;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.lot-modal-close:hover {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+}
+
+/* صورة المودال */
+.lot-modal-img-wrap {
+  height: 400px;
+  overflow: hidden;
+}
+.lot-modal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* محتوى المودال يمين */
+.lot-modal-info {
+  padding: 42px 34px 38px;
+}
+
+.lot-modal-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.62rem;
+  letter-spacing: 1.8px;
+  color: var(--gold);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.modal-tag-line {
+  width: 26px;
+  height: 1px;
+  background: var(--gold);
+  display: inline-block;
+}
+
+.lot-modal-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1rem;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.lot-modal-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+  opacity: 1;
+  margin: 0 0 20px 0;
+}
+
+.lot-modal-price-label {
+  font-size: 0.6rem;
+  letter-spacing: 1.6px;
+  color: #9a9a9a;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.lot-modal-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 22px;
+  line-height: 1;
+}
+
+.btn-modal-bid {
+  width: 100%;
+  background: var(--gold);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 18px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+.btn-modal-bid:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+/* جعل البطاقات قابلة للضغط */
+.gallery-card {
+  cursor: pointer;
+}
+
+/* استجابة المودال على الجوال */
+@media (max-width: 767px) {
+  .lot-modal-img-wrap {
+    height: 240px;
+  }
+  .lot-modal-info {
+    padding: 22px 22px 26px;
+  }
+  .lot-modal-title {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+  }
+  .lot-modal-price {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+}
+/* about */
+/* ================= ABOUT SECTION ================= */
+.about-section {
+  background: var(--bg-black);
+  padding: 20px 0 40px;
+}
+
+.about-header {
+  margin-bottom: 24px;
+}
+
+.about-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.68rem;
+  letter-spacing: 2.2px;
+  color: var(--gold);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.about-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5.5vw, 4.2rem);
+  font-weight: 400;
+  color: var(--white);
+  margin: 0;
+  line-height: 1;
+}
+
+.about-desc-wrap {
+  max-width: 440px;
+}
+
+.about-desc {
+  font-size: 0.82rem;
+  color: #b5b5b5;
+  line-height: 1.8;
+  margin: 0;
+  font-weight: 300;
+}
+
+.about-divider {
+  border-color: rgba(255, 255, 255, 0.12);
+  opacity: 1;
+  margin: 0 0 28px 0;
+}
+
+/* Big gallery image */
+.about-image-wrap {
+  width: 100%;
+  height: 520px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Caption below image */
+.about-caption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.62rem;
+  letter-spacing: 2px;
+  color: #8f8f8f;
+  text-transform: uppercase;
+  margin-top: 16px;
+  font-weight: 500;
+}
+
+.caption-line {
+  width: 18px;
+  height: 1px;
+  background: #8f8f8f;
+  display: inline-block;
+}
+
+/* ================= ABOUT RESPONSIVE ================= */
+@media (max-width: 991px) {
+  .about-desc-wrap {
+    max-width: 100%;
+  }
+  .about-image-wrap {
+    height: 380px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-title {
+    font-size: 2.4rem;
+  }
+  .about-image-wrap {
+    height: 240px;
+    border-radius: 10px;
+  }
+  .about-desc {
+    font-size: 0.78rem;
+  }
+}
+
+/*contact*/
+/* ================= CONTACT SECTION ================= */
+.contact-section {
+  background: var(--bg-black);
+  padding: 20px 0 50px;
+}
+
+.contact-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.68rem;
+  letter-spacing: 2.2px;
+  color: var(--gold);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  font-weight: 400;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 22px;
+}
+
+.contact-lead {
+  font-size: 0.82rem;
+  color: #b5b5b5;
+  line-height: 1.85;
+  font-weight: 300;
+  margin: 0;
+}
+
+/* ===== Form Card ===== */
+.contact-card {
+  background: #101010;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 34px 30px 32px;
+}
+
+.contact-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 24px;
+}
+
+.dya-label {
+  font-size: 0.72rem;
+  color: #d6d6d6;
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.dya-input {
+  background: #070707 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 0.82rem !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dya-input::placeholder {
+  color: #6f6f6f !important;
+  font-size: 0.78rem;
+}
+
+.dya-input:focus {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 0 2px rgba(214, 178, 76, 0.15) !important;
+  background: #0a0a0a !important;
+}
+
+/* زر الإرسال الذهبي */
+.btn-submit {
+  background: var(--gold);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 38px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+  margin-top: 4px;
+}
+
+.btn-submit:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+/* ===== Divider & Follow Row ===== */
+.contact-divider {
+  border-color: rgba(255, 255, 255, 0.12);
+  opacity: 1;
+  margin: 42px 0 30px;
+}
+
+.follow-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.follow-sub {
+  font-size: 0.75rem;
+  color: #9a9a9a;
+  margin: 0;
+  font-weight: 300;
+}
+
+.follow-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.follow-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 150px;
+  padding: 12px 18px;
+  background: #0a0a0a;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+  color: #f0f0f0;
+  font-size: 0.78rem;
+  font-weight: 400;
+  transition: all 0.25s ease;
+}
+
+.follow-btn i {
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.follow-btn:hover {
+  border-color: var(--gold);
+  background: rgba(214, 178, 76, 0.08);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ================= CONTACT RESPONSIVE ================= */
+@media (max-width: 991px) {
+  .contact-lead br {
+    display: none;
+  }
+  .follow-socials {
+    width: 100%;
+  }
+  .follow-btn {
+    flex: 1;
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-title {
+    font-size: 2.4rem;
+  }
+  .contact-card {
+    padding: 24px 18px 22px;
+  }
+  .contact-card-title {
+    font-size: 1.4rem;
+  }
+  .btn-submit {
+    width: 100%;
+  }
+  .follow-socials {
+    flex-direction: column;
+  }
+  .follow-btn {
+    width: 100%;
+  }
+}
+
+/*login*/
+/* ================= AUTH PAGES (Login / Signup) ================= */
+.auth-page {
+  background: var(--bg-black);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Simple Header */
+.auth-header {
+  background: var(--bg-black);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Main centered area */
+.auth-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 16px 70px;
+}
+
+.auth-inner {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Eyebrow with lines both sides */
+.auth-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 0.62rem;
+  letter-spacing: 2.2px;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.auth-line {
+  width: 26px;
+  height: 1px;
+  background: rgba(214, 178, 76, 0.6);
+  display: inline-block;
+}
+
+/* Title */
+.auth-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 10px;
+  line-height: 1.05;
+}
+
+.auth-subtitle {
+  font-size: 0.82rem;
+  color: #a5a5a5;
+  margin-bottom: 34px;
+  font-weight: 300;
+}
+
+/* Form Card */
+.auth-card {
+  background: #101010;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 28px 26px 30px;
+  text-align: left;
+}
+
+/* Submit Button */
+.btn-auth-submit {
+  width: 100%;
+  background: var(--gold);
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.btn-auth-submit:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+/* Bottom text */
+.auth-bottom-text {
+  margin-top: 22px;
+  font-size: 0.75rem;
+  color: #9a9a9a;
+  font-weight: 300;
+}
+
+.auth-link {
+  color: var(--gold);
+  font-weight: 500;
+  margin-left: 4px;
+  transition: color 0.2s ease;
+}
+.auth-link:hover {
+  color: var(--gold-light);
+  text-decoration: underline;
+}
+
+/* ================= AUTH RESPONSIVE ================= */
+@media (max-width: 576px) {
+  .auth-main {
+    padding: 36px 14px 50px;
+  }
+  .auth-card {
+    padding: 22px 18px 24px;
+  }
+  .auth-title {
+    font-size: 2.2rem;
+  }
+}
+
+
+
+/* ===== توحيد شكل بطاقات Gallery مع Auctions ===== */
+.gallery-card {
+  background: #111111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(214, 178, 76, 0.4) !important;
+}
+
+.gallery-card-body {
+  padding: 22px 24px 24px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1;
+}
+
+.gallery-name {
+  margin-bottom: 26px !important;
+}
+
+.gallery-card-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+/* ===== ASIDE (متطلب HTML5 الدلالي) ===== */
+.dya-aside .aside-box {
+  background: #111111;
+  border: 1px solid rgba(214, 178, 76, 0.35);
+  border-radius: 12px;
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.dya-aside .aside-title {
+  font-family: 'Playfair Display', serif;
+  color: #D6B24C;
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+.dya-aside .aside-text {
+  color: #b5b5b5;
+  font-size: 0.85rem;
+}
+/* ===== WOWSLIDER ===== */
+.dya-wowslider {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: #0a0a0a;
+}
+.dya-wowslider .ws_images {
+  overflow: hidden;
+}
+.dya-wowslider .ws_images ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: transform 0.6s ease;
+}
+.dya-wowslider .ws_images li {
+  flex: 0 0 100%;
+  width: 100%;
+  position: relative;
+}
+.dya-wowslider .ws_images img {
+  width: 100%;
+  height: 420px;
+  display: block;
+  object-fit: contain;
+  background: #0a0a0a;
+}
+.dya-wowslider .ws_bullets {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.dya-wowslider .ws_bullets div {
+  display: flex;
+  gap: 8px;
+}
+.dya-wowslider .ws_bullets a {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.35);
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  font-size: 0.72rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+.dya-wowslider .ws_bullets a.active,
+.dya-wowslider .ws_bullets a:hover {
+  background: #D6B24C;
+  border-color: #D6B24C;
+  color: #000;
+  font-weight: 600;
+}
+.dya-wowslider .ws_controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 14px;
+  pointer-events: none;
+}
+.dya-wowslider .ws_controls a {
+  pointer-events: auto;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.55);
+  border: 1px solid rgba(214,178,76,0.5);
+  color: #D6B24C;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+.dya-wowslider .ws_controls a:hover {
+  background: #D6B24C;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .dya-wowslider .ws_images img { height: 240px; }
+}
